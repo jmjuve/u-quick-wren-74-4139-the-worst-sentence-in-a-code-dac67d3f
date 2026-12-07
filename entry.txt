@@ -1,0 +1,1 @@
+Your PR description says 'minor refactor', yet this 2,000-line diff renames every variable and I still can't tell what it does.
